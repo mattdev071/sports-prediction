@@ -1,0 +1,182 @@
+{
+  "matches": [
+    {
+      "home_team": "Cincinnati Reds",
+      "away_team": "St. Louis Cardinals",
+      "prediction": "HOME",
+      "actual_result": "AWAY",
+      "home_score": 5,
+      "away_score": 7,
+      "correct": false,
+      "odds": 1.74,
+      "date": "2025-08-29",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Philadelphia Phillies",
+      "away_team": "Atlanta Braves",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 2,
+      "away_score": 1,
+      "correct": true,
+      "odds": 1.54,
+      "date": "2025-08-29",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Washington Nationals",
+      "away_team": "Tampa Bay Rays",
+      "prediction": "AWAY",
+      "actual_result": "AWAY",
+      "home_score": 1,
+      "away_score": 4,
+      "correct": true,
+      "odds": 1.71,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Toronto Blue Jays",
+      "away_team": "Milwaukee Brewers",
+      "prediction": "AWAY",
+      "actual_result": "AWAY",
+      "home_score": 2,
+      "away_score": 7,
+      "correct": true,
+      "odds": 2.14,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Boston Red Sox",
+      "away_team": "Pittsburgh Pirates",
+      "prediction": "HOME",
+      "actual_result": "AWAY",
+      "home_score": 2,
+      "away_score": 4,
+      "correct": false,
+      "odds": 1.88,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "New York Mets",
+      "away_team": "Miami Marlins",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 19,
+      "away_score": 9,
+      "correct": true,
+      "odds": 1.55,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Chicago White Sox",
+      "away_team": "New York Yankees",
+      "prediction": "AWAY",
+      "actual_result": "AWAY",
+      "home_score": 2,
+      "away_score": 10,
+      "correct": true,
+      "odds": 1.45,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Houston Astros",
+      "away_team": "Los Angeles Angels",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 2,
+      "away_score": 0,
+      "correct": true,
+      "odds": 1.60,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Kansas City Royals",
+      "away_team": "Detroit Tigers",
+      "prediction": "AWAY",
+      "actual_result": "AWAY",
+      "home_score": 3,
+      "away_score": 5,
+      "correct": true,
+      "odds": 2.03,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Minnesota Twins",
+      "away_team": "San Diego Padres",
+      "prediction": "AWAY",
+      "actual_result": "HOME",
+      "home_score": 7,
+      "away_score": 4,
+      "correct": false,
+      "odds": 1.75,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Colorado Rockies",
+      "away_team": "Chicago Cubs",
+      "prediction": "AWAY",
+      "actual_result": "AWAY",
+      "home_score": 7,
+      "away_score": 11,
+      "correct": true,
+      "odds": 1.43,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Oakland Athletics",
+      "away_team": "Texas Rangers",
+      "prediction": "HOME",
+      "actual_result": "AWAY",
+      "home_score": 2,
+      "away_score": 5,
+      "correct": false,
+      "odds": 1.69,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "Los Angeles Dodgers",
+      "away_team": "Arizona Diamondbacks",
+      "prediction": "HOME",
+      "actual_result": "AWAY",
+      "home_score": 0,
+      "away_score": 3,
+      "correct": false,
+      "odds": 1.51,
+      "date": "2025-08-30",
+      "league": "MLB"
+    },
+    {
+      "home_team": "San Francisco Giants",
+      "away_team": "Baltimore Orioles",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 15,
+      "away_score": 8,
+      "correct": true,
+      "odds": 1.69,
+      "date": "2025-08-30",
+      "league": "MLB"
+    }
+  ],
+  "summary": {
+    "total_matches": 14,
+    "correct_predictions": 9,
+    "accuracy": 0.64,
+    "home_wins": 5,
+    "away_wins": 9,
+    "draws": 0,
+    "home_prediction_accuracy": 0.50,
+    "away_prediction_accuracy": 0.78
+  }
+}

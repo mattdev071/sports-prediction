@@ -1,0 +1,124 @@
+{
+  "matches": [
+    {
+      "home_team": "Houston Dynamo",
+      "away_team": "St. Louis City SC",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 3,
+      "away_score": 2,
+      "correct": true,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "Colorado Rapids",
+      "away_team": "Sporting Kansas City",
+      "prediction": "HOME",
+      "actual_result": "AWAY",
+      "home_score": 2,
+      "away_score": 4,
+      "correct": false,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "Portland Timbers",
+      "away_team": "Minnesota United",
+      "prediction": "AWAY",
+      "actual_result": "DRAW",
+      "home_score": 1,
+      "away_score": 1,
+      "correct": false,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "San Jose Earthquakes",
+      "away_team": "Austin FC",
+      "prediction": "DRAW",
+      "actual_result": "AWAY",
+      "home_score": 1,
+      "away_score": 3,
+      "correct": false,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "Atlanta United",
+      "away_team": "Nashville SC",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 1,
+      "away_score": 0,
+      "correct": true,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "Charlotte FC",
+      "away_team": "New England Revolution",
+      "prediction": "HOME",
+      "actual_result": "HOME",
+      "home_score": 2,
+      "away_score": 1,
+      "correct": true,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "Columbus Crew",
+      "away_team": "New York Red Bulls",
+      "prediction": "HOME",
+      "actual_result": "DRAW",
+      "home_score": 0,
+      "away_score": 0,
+      "correct": false,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "CF Montréal",
+      "away_team": "Toronto FC",
+      "prediction": "DRAW",
+      "actual_result": "DRAW",
+      "home_score": 1,
+      "away_score": 1,
+      "correct": true,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "Philadelphia Union",
+      "away_team": "FC Cincinnati",
+      "prediction": "AWAY",
+      "actual_result": "HOME",
+      "home_score": 1,
+      "away_score": 0,
+      "correct": false,
+      "date": "2025-08-30",
+      "league": "MLS"
+    },
+    {
+      "home_team": "DC United",
+      "away_team": "New York City FC",
+      "prediction": "AWAY",
+      "actual_result": "HOME",
+      "home_score": 2,
+      "away_score": 1,
+      "correct": false,
+      "date": "2025-08-30",
+      "league": "MLS"
+    }
+  ],
+  "summary": {
+    "total_matches": 10,
+    "correct_predictions": 4,
+    "accuracy": 0.40,
+    "home_wins": 4,
+    "away_wins": 4,
+    "draws": 2,
+    "missed_draws": 2,
+    "draw_accuracy": 0.50
+  }
+}
